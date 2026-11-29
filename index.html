@@ -8,21 +8,21 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            max-width: 850px;
-            margin: 50px auto;
-            padding: 0 24px;
+            margin: 0;
             line-height: 1.7;
             color: #333;
+            background-color: #f5f7fa;
         }
 
         header {
             text-align: center;
-            margin-bottom: 25px;
+            padding: 35px 24px;
+            background-color: #ffffff;
         }
 
         h1 {
-            margin-top: 0;
-            margin-bottom: 0;
+            margin: 0;
+            color: #263746;
         }
 
         header h2 {
@@ -32,16 +32,95 @@
 
         .subtitle {
             color: #666;
-            margin-top: 0;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: #263746;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a.active {
+            background-color: #40566b;
+            border-radius: 4px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 24px;
         }
 
         main h2 {
+            color: #263746;
             margin-top: 25px;
-            margin-bottom: 5px;
+            margin-bottom: 10px;
         }
 
         main p {
             margin-top: 0;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(240px, 1fr)
+            );
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background-color: white;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card h3 {
+            color: #263746;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        .category {
+            color: #666;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .project-link {
+            color: #245c91;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: auto;
+        }
+
+        .project-link:hover,
+        .project-link:focus {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            padding: 30px 20px;
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -55,12 +134,106 @@
         </p>
     </header>
 
+    <nav aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="enhancement-one.html">Software Design</a>
+        <a href="enhancement-two.html">Algorithms</a>
+        <a href="enhancement-three.html">Databases</a>
+    </nav>
+
     <main>
-        <h2>Welcome to My ePortfolio</h2>
-        <p>
-            This portfolio highlights my work throughout the
-            Computer Science program at Southern New Hampshire University.
-        </p>
+        <section>
+            <h2>Welcome to My ePortfolio</h2>
+            <p>
+                This portfolio highlights my work throughout the
+                Computer Science program at Southern New Hampshire
+                University.
+            </p>
+            <p>
+                The artifacts included in this portfolio demonstrate
+                my growth in software design and engineering,
+                algorithms and data structures, and databases.
+                Each enhancement builds upon a project that I
+                previously completed during the program.
+            </p>
+        </section>
+
+        <section>
+            <h2>Capstone Enhancements</h2>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <span class="category">Enhancement One</span>
+
+                    <h3>Software Design and Engineering</h3>
+
+                    <p>
+                        <strong>CS 360 – Event Tracking App</strong>
+                    </p>
+
+                    <p>
+                        Enhanced an Android application to support
+                        recurring events, individual occurrence
+                        exceptions, improved validation, and
+                        better code organization.
+                    </p>
+
+                    <a class="project-link" href="enhancement-one.html">
+                        View Enhancement &rarr;
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <span class="category">Enhancement Two</span>
+
+                    <h3>Algorithms and Data Structures</h3>
+
+                    <p>
+                        <strong>CS 360 – Event Tracking App</strong>
+                    </p>
+
+                    <p>
+                        Implemented searching, filtering, sorting,
+                        and HashMap indexing to improve how users
+                        locate and organize their events.
+                    </p>
+
+                    <a class="project-link" href="enhancement-two.html">
+                        View Enhancement &rarr;
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <span class="category">Enhancement Three</span>
+
+                    <h3>Databases</h3>
+
+                    <p>
+                        <strong>CS 465 – Travlr Getaways</strong>
+                    </p>
+
+                    <p>
+                        Developed an administrator reporting
+                        dashboard using MongoDB aggregation
+                        pipelines, database indexing, date
+                        filtering, and role-based access controls.
+                    </p>
+
+                    <a class="project-link" href="enhancement-three.html">
+                        View Enhancement &rarr;
+                    </a>
+                </article>
+
+            </div>
+        </section>
     </main>
+
+    <footer>
+        Crystal Henry | Computer Science ePortfolio
+        <br>
+        Southern New Hampshire University
+    </footer>
 </body>
 </html>
