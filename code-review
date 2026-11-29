@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Review | Crystal Henry</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f7fa;
+        }
+
+        header {
+            text-align: center;
+            padding: 35px 24px;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            margin: 0;
+            color: #263746;
+        }
+
+        header h2 {
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: #263746;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a.active {
+            background-color: #40566b;
+            border-radius: 4px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 24px;
+        }
+
+        main h2 {
+            color: #263746;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        main h3 {
+            color: #263746;
+            margin-bottom: 5px;
+        }
+
+        main p {
+            margin-top: 0;
+        }
+
+        .content-section {
+            background-color: white;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .video-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 20px 0;
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: #000;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        a.external-link {
+            color: #245c91;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            padding: 30px 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Crystal Henry</h1>
+        <h2>Computer Science ePortfolio</h2>
+        <p class="subtitle">
+            Southern New Hampshire University | CS 499 Capstone
+        </p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="code-review.html" class="active" aria-current="page">
+            Code Review
+        </a>
+        <a href="enhancement-one.html">Software Design</a>
+        <a href="enhancement-two.html">Algorithms</a>
+        <a href="enhancement-three.html">Databases</a>
+    </nav>
+
+    <main>
+        <section class="content-section">
+            <h2>Informal Code Review</h2>
+
+            <p>
+                As part of my Computer Science capstone, I completed
+                a code review of two applications that I previously
+                developed during the program. The purpose of this
+                review was to evaluate the existing functionality,
+                identify areas for improvement, and explain how I
+                planned to enhance each application.
+            </p>
+
+            <p>
+                The two artifacts selected for my capstone were the
+                Event Tracking App from CS 360: Mobile Architecture
+                and Programming and Travlr Getaways from CS 465:
+                Full Stack Development.
+            </p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/DptxQ3A2vug"
+                    title="CS 499 Capstone Informal Code Review"
+                    allow="accelerometer; autoplay; clipboard-write;
+                    encrypted-media; gyroscope; picture-in-picture;
+                    web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p>
+                If the video does not load, it can also be viewed
+                directly on YouTube.
+            </p>
+
+            <a class="external-link"
+               href="https://youtu.be/DptxQ3A2vug"
+               target="_blank"
+               rel="noopener noreferrer">
+                Watch Code Review on YouTube &rarr;
+            </a>
+        </section>
+
+        <section class="content-section">
+            <h2>Proposed Enhancements</h2>
+
+            <h3>Enhancement One: Software Design and Engineering</h3>
+
+            <p>
+                My first proposed enhancement focused on expanding
+                the functionality of the Event Tracking App by
+                introducing recurring events. This enhancement
+                involved modifying the existing application
+                structure, improving validation, and allowing
+                users to manage events that occur more than once.
+            </p>
+
+            <h3>Enhancement Two: Algorithms and Data Structures</h3>
+
+            <p>
+                My second proposed enhancement focused on improving
+                how users locate and organize events within the
+                Event Tracking App. I planned to implement
+                searching, filtering, and sorting functionality
+                while exploring the use of different algorithms
+                and data structures.
+            </p>
+
+            <h3>Enhancement Three: Databases</h3>
+
+            <p>
+                My third proposed enhancement focused on expanding
+                Travlr Getaways by developing an administrative
+                reporting dashboard. I planned to use MongoDB
+                aggregation pipelines to retrieve and summarize
+                reservation data, allowing administrators to
+                better understand booking activity, traveler
+                totals, and revenue.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Crystal Henry | Computer Science ePortfolio
+        <br>
+        Southern New Hampshire University
+    </footer>
+</body>
+</html>
