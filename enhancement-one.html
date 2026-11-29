@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Design and Engineering | Crystal Henry</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f7fa;
+        }
+
+        header {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 35px 24px;
+        }
+
+        header h1 {
+            color: #263746;
+            margin: 0;
+        }
+
+        header p {
+            color: #666;
+            margin: 8px 0 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: #263746;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a.active {
+            background-color: #40566b;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 24px;
+        }
+
+        section {
+            background-color: white;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        h2, h3 {
+            color: #263746;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        a {
+            color: #245c91;
+        }
+
+        .subtitle {
+            color: #666;
+        }
+
+        .artifact-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .artifact-card {
+            background-color: #f5f7fa;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .artifact-card h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            padding: 24px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Crystal Henry</h1>
+        <p>Computer Science ePortfolio</p>
+        <p>Southern New Hampshire University | CS 499 Capstone</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="enhancement-one.html" class="active" aria-current="page">
+            Enhancement One
+        </a>
+        <a href="enhancement-two.html">Enhancement Two</a>
+        <a href="enhancement-three.html">Enhancement Three</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Enhancement One: Software Design and Engineering</h2>
+
+            <h3>Event Tracking App</h3>
+
+            <p class="subtitle">
+                Original Course: CS 360 – Mobile Architecture and Programming
+            </p>
+
+            <p>
+                Technologies: Java, Android Studio, SQLite
+            </p>
+
+            <p>
+                This enhancement focuses on expanding the functionality of
+                an existing Android application through recurring events,
+                improved validation, data consistency, and better code
+                organization.
+            </p>
+        </section>
+
+        <section>
+            <h2>Project Artifacts</h2>
+
+            <div class="artifact-links">
+
+                <div class="artifact-card">
+                    <h3>Original Application</h3>
+
+                    <p>
+                        The original Event Tracking App developed in CS 360,
+                        featuring user accounts, event management, and
+                        optional SMS reminders.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Original"
+                       target="_blank" rel="noopener noreferrer">
+                        View Original Source Code
+                    </a>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Enhanced Application</h3>
+
+                    <p>
+                        The enhanced application featuring recurring events,
+                        individual occurrence deletion, improved validation,
+                        database transactions, and reorganized application
+                        logic.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Enhancement-One"
+                       target="_blank" rel="noopener noreferrer">
+                        View Enhanced Source Code
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Enhancement Highlights</h2>
+
+            <ul>
+                <li>Daily, weekly, and monthly recurring events.</li>
+                <li>Optional recurrence end dates.</li>
+                <li>Individual occurrence and recurring series deletion.</li>
+                <li>Separate database tables for recurrence settings and exceptions.</li>
+                <li>Database transactions to maintain data consistency.</li>
+                <li>Improved event and date validation.</li>
+                <li>Separation of responsibilities through dedicated helper classes.</li>
+                <li>Extended user ownership protections.</li>
+                <li>Improved Javadocs and inline documentation.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Enhancement Narrative</h2>
+
+            <h3>Artifact Description and Selection</h3>
+
+            <p>
+                The artifact I selected for the software engineering and
+                design category is my Event Tracking App, originally
+                developed in CS 360. Built in Java with Android Studio and
+                SQLite, it allowed users to create an account, log in,
+                manage events, and receive optional SMS reminders. I
+                selected this artifact because it brings together several
+                layers of a complete application, including the user
+                interface, business logic, a relational database, user
+                accounts, and notifications, so improving it required
+                design decisions that impacted the whole system rather
+                than one isolated feature. It also had clear limitations
+                worth addressing.
+            </p>
+
+            <h3>Software Design and Engineering Improvements</h3>
+
+            <p>
+                For this enhancement, I added recurring events that repeat
+                daily, weekly, or monthly, with an optional end date.
+                Users can skip individual occurrences, choose whether to
+                delete one occurrence or an entire series, and receive SMS
+                reminders for each scheduled occurrence. I stored
+                recurrence settings and skipped dates in separate tables,
+                so occurrences are generated when needed rather than saved
+                individually and used database transactions so an event
+                and its recurrence settings are always saved together. I
+                also reorganized the event form logic, which had been
+                handled in a single activity, into EventValidator,
+                EventDateTimePicker, EventDeletionHandler, and
+                EventFormData, and kept date calculations in
+                RecurrenceCalculator, separate from database operations.
+                This made the code easier to understand and maintain.
+            </p>
+
+            <h3>Course Outcomes</h3>
+
+            <p>
+                This enhancement supports the outcomes involving software
+                engineering, problem-solving, communication, and security.
+                I applied problem-solving when deciding how recurrence
+                data should be stored, calculated, and updated. The
+                original application already restricted events by user
+                ownership, and I extended that protection to the new
+                recurrence data. I also enforced case-insensitive unique
+                usernames in both the application and the database and
+                expanded the Javadocs and inline comments. These
+                improvements align with my Module One plan, and my
+                remaining enhancements will address algorithms, data
+                structures, and databases.
+            </p>
+
+            <h3>Challenges and Lessons Learned</h3>
+
+            <p>
+                My biggest lesson was that adding a feature to an existing
+                application is more complex than it first appears.
+                Recurring events required handling changed start dates,
+                updated frequencies, removed end dates, and skipped
+                occurrences, each of which affects the stored schedule.
+                In one case, the application rejected a valid update
+                because a new end date was checked against the old start
+                date, which taught me how the order of operations affects
+                validation. Manual testing of edits, recurrence changes,
+                skipped and deleted occurrences, and invalid input helped
+                me find problems, trace them to their cause, and fix them
+                without introducing new issues. Overall, this enhancement
+                taught me to consider how new functionality affects an
+                existing system, to design for data consistency, and to
+                revisit earlier decisions when needed.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Crystal Henry | CS 499 Computer Science Capstone</p>
+    </footer>
+
+</body>
+</html>
