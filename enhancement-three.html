@@ -1,0 +1,336 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Databases | Crystal Henry</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f5f7fa;
+        }
+
+        header {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 35px 24px;
+        }
+
+        header h1 {
+            color: #263746;
+            margin: 0;
+        }
+
+        header p {
+            color: #666;
+            margin: 8px 0 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background-color: #263746;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        nav a:hover,
+        nav a:focus,
+        nav a.active {
+            background-color: #40566b;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 24px;
+        }
+
+        section {
+            background-color: white;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        h2, h3 {
+            color: #263746;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        a {
+            color: #245c91;
+        }
+
+        .subtitle {
+            color: #666;
+        }
+
+        .artifact-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .artifact-card {
+            background-color: #f5f7fa;
+            border: 1px solid #dce1e6;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .artifact-card h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            padding: 24px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Crystal Henry</h1>
+        <p>Computer Science ePortfolio</p>
+        <p>Southern New Hampshire University | CS 499 Capstone</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="enhancement-one.html">Enhancement One</a>
+        <a href="enhancement-two.html">Enhancement Two</a>
+        <a href="enhancement-three.html" class="active" aria-current="page">
+            Enhancement Three
+        </a>
+    </nav>
+
+    <main>
+
+        <!-- Artifact Overview -->
+        <section>
+            <h2>Enhancement Three: Databases</h2>
+
+            <h3>Travlr Getaways</h3>
+
+            <p class="subtitle">
+                Original Course: CS 465 – Full Stack Development
+            </p>
+
+            <p>
+                Technologies: MongoDB, Mongoose, Express.js,
+                Angular, Node.js, JavaScript, TypeScript
+            </p>
+
+            <p>
+                This enhancement focuses on improving the database
+                functionality of the Travlr Getaways application by
+                implementing administrative reporting, MongoDB
+                aggregation pipelines, booking-date filtering,
+                compound indexing, and administrator authorization.
+            </p>
+        </section>
+
+        <!-- Project Artifacts -->
+        <section>
+            <h2>Project Artifacts</h2>
+
+            <div class="artifact-links">
+
+                <div class="artifact-card">
+                    <h3>Original Application</h3>
+
+                    <p>
+                        The original Travlr Getaways application developed
+                        in CS 465, featuring a customer-facing travel
+                        website, reservation functionality, and an
+                        administrative single-page application.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-TravlrGetaways/tree/main/Original"
+                       target="_blank" rel="noopener noreferrer">
+                        View Original Source Code
+                    </a>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Enhanced Application</h3>
+
+                    <p>
+                        The enhanced application featuring administrative
+                        reporting, MongoDB aggregation pipelines,
+                        booking-date filtering, compound indexing,
+                        and administrator access controls.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-TravlrGetaways/tree/main/Enhancement-Three"
+                       target="_blank" rel="noopener noreferrer">
+                        View Enhanced Source Code
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Enhancement Highlights -->
+        <section>
+            <h2>Enhancement Highlights</h2>
+
+            <ul>
+                <li>
+                    Administrative reporting dashboard integrated
+                    into the Angular application.
+                </li>
+
+                <li>
+                    MongoDB aggregation pipelines for calculating
+                    total confirmed reservations, travelers, and revenue.
+                </li>
+
+                <li>
+                    Trip-based reporting using a $lookup aggregation
+                    stage to combine reservation and trip information.
+                </li>
+
+                <li>
+                    Retention of reservation totals when associated
+                    trip information cannot be found.
+                </li>
+
+                <li>
+                    Monthly reporting grouped by booking year and month.
+                </li>
+
+                <li>
+                    Booking-date filtering that includes the entire
+                    selected end date.
+                </li>
+
+                <li>
+                    Compound indexing on reservation status and
+                    booking date to support reporting queries.
+                </li>
+
+                <li>
+                    Administrator-only login, route guards,
+                    navigation links, and backend authorization checks.
+                </li>
+
+                <li>
+                    Updated database shutdown functionality for
+                    compatibility with the installed version of Mongoose.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Enhancement Narrative -->
+        <section>
+            <h2>Enhancement Narrative</h2>
+
+            <h3>Artifact Description and Selection</h3>
+
+            <p>
+                The artifact I selected for the databases category is my
+                Travlr Getaways application, originally developed in CS 465,
+                which I completed in October 2026. The application was
+                developed using the MEAN stack (MongoDB, Express, Angular,
+                and Node.js) and allows customers to view and reserve trips
+                and administrators to manage trip information. However,
+                administrators had limited ways to use the reservation data
+                stored in the database. I selected this artifact because
+                adding reporting functionality allowed me to demonstrate
+                my understanding of database relationships, aggregation,
+                and indexing.
+            </p>
+
+            <h3>Database Improvements</h3>
+
+            <p>
+                For this enhancement, I created an administrator reporting
+                dashboard that uses existing reservation data to provide
+                information about bookings. I used MongoDB aggregation
+                pipelines to calculate total confirmed reservations,
+                travelers, and revenue, as well as reservation statistics
+                by trip and month. The trip report uses a $lookup stage to
+                retrieve information from the trips collection while
+                retaining reservation totals if the associated trip cannot
+                be found. The monthly report groups reservations by booking
+                year and month. Administrators can also filter reports by
+                booking date, and I created a compound index on reservation
+                status and booking date to support these queries.
+            </p>
+
+            <h3>Course Outcomes</h3>
+
+            <p>
+                This enhancement supports the course outcomes involving
+                database design, problem-solving, communication, and
+                security. I applied database design principles when
+                determining how to retrieve and combine information from
+                existing collections and considered query efficiency when
+                selecting the fields to include in the compound index.
+                I also implemented authorization checks to restrict
+                reporting functionality to administrators. Additionally,
+                I expanded the application's documentation and created
+                an interface that presents reservation data in a way that
+                administrators can easily understand. These improvements
+                align with my Module One plan and build upon the course
+                outcomes addressed in my previous enhancements.
+            </p>
+
+            <h3>Challenges and Lessons Learned</h3>
+
+            <p>
+                One of the biggest lessons I learned was that adding
+                reporting functionality involves more than retrieving
+                information from a database. I needed to consider how
+                reservation data should be grouped, filtered, and presented
+                to provide meaningful results. Implementing date filtering
+                also required consideration of how dates are stored in
+                MongoDB to ensure that the entire selected end date was
+                included. During code review and testing, I found that the
+                existing database shutdown method used a callback that was
+                no longer supported by the installed version of Mongoose,
+                which I corrected. I also found that customers could still
+                log in to the administrator application, so I restricted
+                administrator login, applied administrator route guards,
+                and updated the visibility of administrator-only links
+                while maintaining authorization checks on the backend.
+                These challenges taught me to consider how database
+                functionality relates to data integrity, security, and
+                other areas of an application. Overall, this enhancement
+                helped me better understand how databases can be used not
+                only to store information but also to provide information
+                that supports business decisions.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Crystal Henry | CS 499 Computer Science Capstone</p>
+    </footer>
+
+</body>
+</html>
