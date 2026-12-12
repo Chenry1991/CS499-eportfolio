@@ -1,300 +1,195 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Algorithms and Data Structures | Crystal Henry</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            line-height: 1.7;
-            color: #333;
-            background-color: #f5f7fa;
-        }
-
-        header {
-            background-color: #ffffff;
-            text-align: center;
-            padding: 35px 24px;
-        }
-
-        header h1 {
-            color: #263746;
-            margin: 0;
-        }
-
-        header p {
-            color: #666;
-            margin: 8px 0 0;
-        }
-
-        nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            background-color: #263746;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 16px;
-            font-weight: bold;
-            border-radius: 4px;
-        }
-
-        nav a:hover,
-        nav a:focus,
-        nav a.active {
-            background-color: #40566b;
-        }
-
-        main {
-            max-width: 1000px;
-            margin: 35px auto;
-            padding: 0 24px;
-        }
-
-        section {
-            background-color: white;
-            border: 1px solid #dce1e6;
-            border-radius: 8px;
-            padding: 24px;
-            margin-bottom: 24px;
-        }
-
-        h2, h3 {
-            color: #263746;
-        }
-
-        h2 {
-            margin-top: 0;
-        }
-
-        a {
-            color: #245c91;
-        }
-
-        .subtitle {
-            color: #666;
-        }
-
-        .artifact-links {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 20px;
-        }
-
-        .artifact-card {
-            background-color: #f5f7fa;
-            border: 1px solid #dce1e6;
-            border-radius: 8px;
-            padding: 20px;
-        }
-
-        .artifact-card h3 {
-            margin-top: 0;
-        }
-
-        footer {
-            text-align: center;
-            color: #666;
-            padding: 24px;
-            font-size: 14px;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-
     <header>
         <h1>Crystal Henry</h1>
         <p>Computer Science ePortfolio</p>
-        <p>Southern New Hampshire University | CS 499 Capstone</p>
     </header>
 
     <nav aria-label="Main navigation">
-    <a href="index.html">Home</a>
-    <a href="code-review.html">Code Review</a>
-    <a href="enhancement-one.html">Enhancement One</a>
-    <a href="enhancement-two.html" class="active" aria-current="page">
-        Enhancement Two
-    </a>
-    <a href="enhancement-three.html">Enhancement Three</a>
-</nav>
+        <a href="index.html">Home</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="enhancement-one.html">Software Design</a>
+        <a href="enhancement-two.html" class="active" aria-current="page">Algorithms</a>
+        <a href="enhancement-three.html">Databases</a>
+    </nav>
 
     <main>
 
         <section>
-    <h2>Enhancement Two: Algorithms and Data Structures</h2>
+            <span class="category">Enhancement Two</span>
 
-    <h3>Event Tracking App</h3>
+            <h2>Algorithms and Data Structures</h2>
 
-    <p class="subtitle">
-        Original Course: CS 360 – Mobile Architecture and Programming
-    </p>
+            <h3>Event Tracking App</h3>
 
-    <p>
-        Technologies: Java, Android Studio, SQLite
-    </p>
-
-    <p>
-        This enhancement builds upon the previous software design
-        and engineering enhancement by implementing searching,
-        filtering, sorting, and HashMap indexing to improve how
-        users locate and organize their events.
-    </p>
-</section>
-
-        <section>
-    <h2>Project Artifacts</h2>
-
-    <div class="artifact-links">
-
-        <div class="artifact-card">
-            <h3>Original Application</h3>
-
-            <p>
-                The original Event Tracking App developed in CS 360,
-                featuring user accounts, event management, and
-                optional SMS reminders.
+            <p class="subtitle">
+                Original Course: CS 360 &ndash; Mobile Architecture and Programming
             </p>
 
-            <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Original"
-               target="_blank" rel="noopener noreferrer">
-                View Original Source Code
-            </a>
-        </div>
-
-        <div class="artifact-card">
-            <h3>Enhanced Application</h3>
+            <div class="technology-tags">
+                <span class="technology-tag">Java</span>
+                <span class="technology-tag">Android Studio</span>
+                <span class="technology-tag">SQLite</span>
+            </div>
 
             <p>
-                The enhanced application featuring linear searching,
-                HashMap indexing, event filtering, Comparator-based
-                sorting, and improved data retrieval efficiency.
+                This enhancement builds upon the previous software design
+                and engineering enhancement by implementing searching,
+                filtering, sorting, and HashMap indexing to improve how
+                users locate and organize their events.
+            </p>
+        </section>
+
+        <section>
+            <h2>Project Artifacts</h2>
+
+            <div class="artifact-links">
+
+                <div class="artifact-card">
+                    <h3>Original Application</h3>
+
+                    <p>
+                        The original Event Tracking App developed in CS 360,
+                        featuring user accounts, event management, and
+                        optional SMS reminders.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Original"
+                       target="_blank" rel="noopener noreferrer">
+                        View Original Source Code &rarr;
+                    </a>
+                </div>
+
+                <div class="artifact-card">
+                    <h3>Enhanced Application</h3>
+
+                    <p>
+                        The enhanced application featuring linear searching,
+                        HashMap indexing, event filtering, Comparator-based
+                        sorting, and improved data retrieval efficiency.
+                    </p>
+
+                    <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Enhancement-Two"
+                       target="_blank" rel="noopener noreferrer">
+                        View Enhanced Source Code &rarr;
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Enhancement Highlights</h2>
+
+            <ul>
+                <li>Dedicated EventSearchService class for searching, filtering, and sorting.</li>
+                <li>Case-insensitive linear searching by event name.</li>
+                <li>HashMap indexing to support efficient exact-name searches.</li>
+                <li>Filtering by upcoming, one-time, and recurring events.</li>
+                <li>Comparator-based sorting by date or name in ascending or descending order.</li>
+                <li>Chronological time comparisons using minutes after midnight.</li>
+                <li>Cached event data and HashMap index to reduce unnecessary operations.</li>
+                <li>Limited recurring occurrence generation to improve efficiency.</li>
+                <li>Consolidated Filter &amp; Sort dialog with a summary of current selections.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Enhancement Narrative</h2>
+
+            <h3>Artifact Description and Selection</h3>
+
+            <p>
+                The artifact I selected for the algorithms and data structures
+                category is my Event Tracking App, originally developed in CS 360
+                using Java, Android Studio, and SQLite. The application allows
+                users to create accounts, manage events, and receive optional
+                SMS reminders, but it offered limited ways to find specific
+                events or organize them. I selected this artifact because
+                improving how users search for and organize events allowed me
+                to demonstrate my understanding of algorithms and data structures.
             </p>
 
-            <a href="https://github.com/Chenry1991/CS499-EventTrackingApp/tree/main/Enhancement-Two"
-               target="_blank" rel="noopener noreferrer">
-                View Enhanced Source Code
-            </a>
-        </div>
+            <h3>Algorithms and Data Structures Improvements</h3>
 
-    </div>
-</section>
+            <p>
+                For this enhancement, I created an EventSearchService class
+                that searches, filters, and sorts events, including the recurring
+                occurrences from my previous enhancement. A linear search finds
+                events whose names contain the search text, while a HashMap
+                supports exact-name searches. The HashMap stores lowercase event
+                names as keys and lists of matching events as values, allowing
+                multiple events to share the same name. Once the index is built,
+                exact-name lookups take constant time on average rather than
+                the linear time required to check each name. Users can also
+                filter upcoming, one-time, or recurring events and use
+                Comparator-based sorting to order events by date or name in
+                ascending or descending order. The application searches first,
+                then filters the results, and finally sorts them. My original
+                plan also included past-event and date-range filtering. I
+                implemented these methods but did not add them to the interface
+                because recurring occurrences are generated from the current
+                date forward. A past-event filter would mainly display past
+                one-time events, and a distant date range could miss occurrences
+                beyond the twelve generated for each series. The methods remain
+                available for future enhancements.
+            </p>
 
-        <section>
-    <h2>Enhancement Highlights</h2>
+            <h3>Course Outcomes</h3>
 
-    <ul>
-        <li>Dedicated EventSearchService class for searching, filtering, and sorting.</li>
-        <li>Case-insensitive linear searching by event name.</li>
-        <li>HashMap indexing to support efficient exact-name searches.</li>
-        <li>Filtering by upcoming, one-time, and recurring events.</li>
-        <li>Comparator-based sorting by date or name in ascending or descending order.</li>
-        <li>Chronological time comparisons using minutes after midnight.</li>
-        <li>Cached event data and HashMap index to reduce unnecessary operations.</li>
-        <li>Limited recurring occurrence generation to improve efficiency.</li>
-        <li>Consolidated Filter &amp; Sort dialog with a summary of current selections.</li>
-    </ul>
-</section>
+            <p>
+                This enhancement supports the course outcomes involving
+                algorithms, problem-solving, and communication. I applied
+                algorithm design principles when selecting search approaches
+                and considered efficiency when deciding when to retrieve events
+                and build the index. Rather than rebuilding them with every
+                search, the application caches the event list and HashMap and
+                refreshes them whenever the user returns to the screen, such
+                as after adding, editing, or deleting an event. These
+                improvements align with my Module One plan, while my remaining
+                database enhancement will address additional course outcomes.
+            </p>
 
-        <section>
-    <h2>Enhancement Narrative</h2>
+            <h3>Challenges and Lessons Learned</h3>
 
-    <h3>Artifact Description and Selection</h3>
-
-    <p>
-        The artifact I selected for the algorithms and data structures
-        category is my Event Tracking App, originally developed in CS 360
-        using Java, Android Studio, and SQLite. The application allows
-        users to create accounts, manage events, and receive optional
-        SMS reminders, but it offered limited ways to find specific
-        events or organize them. I selected this artifact because
-        improving how users search for and organize events allowed me
-        to demonstrate my understanding of algorithms and data structures.
-    </p>
-
-    <h3>Algorithms and Data Structures Improvements</h3>
-
-    <p>
-        For this enhancement, I created an EventSearchService class
-        that searches, filters, and sorts events, including the recurring
-        occurrences from my previous enhancement. A linear search finds
-        events whose names contain the search text, while a HashMap
-        supports exact-name searches. The HashMap stores lowercase event
-        names as keys and lists of matching events as values, allowing
-        multiple events to share the same name. Once the index is built,
-        exact-name lookups take constant time on average rather than
-        the linear time required to check each name. Users can also
-        filter upcoming, one-time, or recurring events and use
-        Comparator-based sorting to order events by date or name in
-        ascending or descending order. The application searches first,
-        then filters the results, and finally sorts them. My original
-        plan also included past-event and date-range filtering. I
-        implemented these methods but did not add them to the interface
-        because recurring occurrences are generated from the current
-        date forward. A past-event filter would mainly display past
-        one-time events, and a distant date range could miss occurrences
-        beyond the twelve generated for each series. The methods remain
-        available for future enhancements.
-    </p>
-
-    <h3>Course Outcomes</h3>
-
-    <p>
-        This enhancement supports the course outcomes involving
-        algorithms, problem-solving, and communication. I applied
-        algorithm design principles when selecting search approaches
-        and considered efficiency when deciding when to retrieve events
-        and build the index. Rather than rebuilding them with every
-        search, the application caches the event list and HashMap and
-        refreshes them whenever the user returns to the screen, such
-        as after adding, editing, or deleting an event. These
-        improvements align with my Module One plan, while my remaining
-        database enhancement will address additional course outcomes.
-    </p>
-
-    <h3>Challenges and Lessons Learned</h3>
-
-    <p>
-        One of the biggest lessons I learned was that choosing an
-        algorithm involves more than producing correct results.
-        During testing and code review, I found that sorting times
-        as text placed 10:00 AM and 1:00 PM before 9:00 AM, which I
-        corrected by converting times to minutes after midnight before
-        comparing them. I also found that reloading events and rebuilding
-        the HashMap with every keystroke was inefficient, and that
-        recurring events with distant end dates could generate far more
-        occurrences than needed. I addressed these issues by caching
-        the data and limiting the generation window. Integrating the
-        features into the interface was another challenge. My first
-        version used separate dropdown menus for filtering and sorting,
-        which crowded the screen, so I replaced them with a single
-        Filter &amp; Sort button that opens a dialog, along with a
-        summary showing the current selections. These challenges taught
-        me to balance correctness, efficiency, and usability. Overall,
-        this enhancement helped me better understand how selecting
-        appropriate algorithms and data structures can improve an
-        application's functionality, performance, and maintainability.
-    </p>
-</section>
+            <p>
+                One of the biggest lessons I learned was that choosing an
+                algorithm involves more than producing correct results.
+                During testing and code review, I found that sorting times
+                as text placed 10:00 AM and 1:00 PM before 9:00 AM, which I
+                corrected by converting times to minutes after midnight before
+                comparing them. I also found that reloading events and rebuilding
+                the HashMap with every keystroke was inefficient, and that
+                recurring events with distant end dates could generate far more
+                occurrences than needed. I addressed these issues by caching
+                the data and limiting the generation window. Integrating the
+                features into the interface was another challenge. My first
+                version used separate dropdown menus for filtering and sorting,
+                which crowded the screen, so I replaced them with a single
+                Filter &amp; Sort button that opens a dialog, along with a
+                summary showing the current selections. These challenges taught
+                me to balance correctness, efficiency, and usability. Overall,
+                this enhancement helped me better understand how selecting
+                appropriate algorithms and data structures can improve an
+                application's functionality, performance, and maintainability.
+            </p>
+        </section>
 
     </main>
 
     <footer>
-        <p>Crystal Henry | CS 499 Computer Science Capstone</p>
+        Crystal Henry | Computer Science ePortfolio
+        <br>
+        Southern New Hampshire University | CS 499 Capstone
     </footer>
-
 </body>
 </html>
-
-
-
-
-
-

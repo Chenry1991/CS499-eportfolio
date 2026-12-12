@@ -5,143 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Databases | Crystal Henry</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            line-height: 1.7;
-            color: #333;
-            background-color: #f5f7fa;
-        }
-
-        header {
-            background-color: #ffffff;
-            text-align: center;
-            padding: 35px 24px;
-        }
-
-        header h1 {
-            color: #263746;
-            margin: 0;
-        }
-
-        header p {
-            color: #666;
-            margin: 8px 0 0;
-        }
-
-        nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            background-color: #263746;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 16px;
-            font-weight: bold;
-            border-radius: 4px;
-        }
-
-        nav a:hover,
-        nav a:focus,
-        nav a.active {
-            background-color: #40566b;
-        }
-
-        main {
-            max-width: 1000px;
-            margin: 35px auto;
-            padding: 0 24px;
-        }
-
-        section {
-            background-color: white;
-            border: 1px solid #dce1e6;
-            border-radius: 8px;
-            padding: 24px;
-            margin-bottom: 24px;
-        }
-
-        h2, h3 {
-            color: #263746;
-        }
-
-        h2 {
-            margin-top: 0;
-        }
-
-        a {
-            color: #245c91;
-        }
-
-        .subtitle {
-            color: #666;
-        }
-
-        .artifact-links {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 20px;
-        }
-
-        .artifact-card {
-            background-color: #f5f7fa;
-            border: 1px solid #dce1e6;
-            border-radius: 8px;
-            padding: 20px;
-        }
-
-        .artifact-card h3 {
-            margin-top: 0;
-        }
-
-        footer {
-            text-align: center;
-            color: #666;
-            padding: 24px;
-            font-size: 14px;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-
     <header>
         <h1>Crystal Henry</h1>
         <p>Computer Science ePortfolio</p>
-        <p>Southern New Hampshire University | CS 499 Capstone</p>
     </header>
 
     <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="code-review.html">Code Review</a>
-        <a href="enhancement-one.html">Enhancement One</a>
-        <a href="enhancement-two.html">Enhancement Two</a>
-        <a href="enhancement-three.html" class="active" aria-current="page">
-            Enhancement Three
-        </a>
+        <a href="enhancement-one.html">Software Design</a>
+        <a href="enhancement-two.html">Algorithms</a>
+        <a href="enhancement-three.html" class="active" aria-current="page">Databases</a>
     </nav>
 
     <main>
 
         <!-- Artifact Overview -->
         <section>
-            <h2>Enhancement Three: Databases</h2>
+            <span class="category">Enhancement Three</span>
+
+            <h2>Databases</h2>
 
             <h3>Travlr Getaways</h3>
 
             <p class="subtitle">
-                Original Course: CS 465 – Full Stack Development
+                Original Course: CS 465 &ndash; Full Stack Development
             </p>
 
-            <p>
-                Technologies: MongoDB, Mongoose, Express.js,
-                Angular, Node.js, JavaScript, TypeScript
-            </p>
+            <div class="technology-tags">
+                <span class="technology-tag">MongoDB</span>
+                <span class="technology-tag">Mongoose</span>
+                <span class="technology-tag">Express.js</span>
+                <span class="technology-tag">Angular</span>
+                <span class="technology-tag">Node.js</span>
+                <span class="technology-tag">JavaScript</span>
+                <span class="technology-tag">TypeScript</span>
+            </div>
 
             <p>
                 This enhancement focuses on improving the database
@@ -170,7 +73,7 @@
 
                     <a href="https://github.com/Chenry1991/CS499-TravlrGetaways/tree/main/Original"
                        target="_blank" rel="noopener noreferrer">
-                        View Original Source Code
+                        View Original Source Code &rarr;
                     </a>
                 </div>
 
@@ -186,7 +89,7 @@
 
                     <a href="https://github.com/Chenry1991/CS499-TravlrGetaways/tree/main/Enhancement-Three"
                        target="_blank" rel="noopener noreferrer">
-                        View Enhanced Source Code
+                        View Enhanced Source Code &rarr;
                     </a>
                 </div>
 
@@ -329,8 +232,9 @@
     </main>
 
     <footer>
-        <p>Crystal Henry | CS 499 Computer Science Capstone</p>
+        Crystal Henry | Computer Science ePortfolio
+        <br>
+        Southern New Hampshire University | CS 499 Capstone
     </footer>
-
 </body>
 </html>
