@@ -34,15 +34,6 @@ Each enhancement page includes links to the original and enhanced applications, 
 
 [View Travlr Getaways Repository](https://github.com/Chenry1991/CS499-TravlrGetaways)
 
-## Website Technologies
-
-- HTML5
-- CSS3
-- Git and GitHub
-- GitHub Pages
-
-The ePortfolio uses a shared stylesheet, responsive layouts, semantic HTML, and accessibility considerations to provide a consistent user experience across different devices.
-
 ## Author
 
 Crystal Henry  
