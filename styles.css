@@ -1,4 +1,9 @@
-/* Color palette and shared settings */
+/* ==================================================
+   Color Palette and Shared Settings
+   ================================================== */
+
+/* Centralizes the color palette to maintain consistent
+   styling and simplify future design changes. */
 :root {
     --midnight: #202238;
     --slate: #30334a;
@@ -12,11 +17,18 @@
     --link: #694b91;
 }
 
-/* General layout */
+/* ==================================================
+   General Layout
+   ================================================== */
+
+/* Includes padding and borders in element dimensions
+   to simplify layout calculations. */
 * {
     box-sizing: border-box;
 }
 
+/* Establishes the default typography, spacing,
+   text color, and background for all portfolio pages. */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     margin: 0;
@@ -25,7 +37,12 @@ body {
     background-color: var(--background);
 }
 
-/* Header */
+/* ==================================================
+   Header
+   ================================================== */
+
+/* Aligns the header content with the main content area
+   while maintaining spacing on smaller screens. */
 header {
     background-color: var(--midnight);
     color: white;
@@ -33,6 +50,7 @@ header {
     text-align: left;
 }
 
+/* Styles the portfolio title with a lavender accent. */
 header h1 {
     margin: 0;
     padding-left: 16px;
@@ -50,7 +68,12 @@ header p {
     font-weight: 400;
 }
 
-/* Navigation */
+/* ==================================================
+   Navigation
+   ================================================== */
+
+/* Uses Flexbox to center navigation links and allow
+   them to wrap when screen space is limited. */
 nav {
     display: flex;
     justify-content: center;
@@ -70,23 +93,31 @@ nav a {
     transition: background-color 0.2s ease;
 }
 
+/* Provides visual feedback for mouse and keyboard users. */
 nav a:hover,
 nav a:focus-visible {
     background-color: rgba(255, 255, 255, 0.08);
 }
 
+/* Visually identifies the currently selected page. */
 nav a.active {
     color: var(--lavender);
     border-bottom-color: var(--lavender);
 }
 
-/* Main content */
+/* ==================================================
+   Main Content
+   ================================================== */
+
+/* Limits the content width to improve readability
+   and maintain consistent alignment across pages. */
 main {
     max-width: 1048px;
     margin: 32px auto;
     padding: 0 24px;
 }
 
+/* Provides consistent containers for portfolio content. */
 section {
     background-color: var(--surface);
     border: 1px solid var(--border);
@@ -95,6 +126,7 @@ section {
     margin-bottom: 24px;
 }
 
+/* Establishes a consistent visual hierarchy for headings. */
 main h2 {
     color: var(--midnight);
     font-size: 24px;
@@ -122,7 +154,12 @@ a {
     color: var(--link);
 }
 
-/* Project and artifact cards */
+/* ==================================================
+   Project and Artifact Cards
+   ================================================== */
+
+/* Creates a responsive grid that adjusts the number
+   of columns based on the available screen width. */
 .project-grid,
 .artifact-links {
     display: grid;
@@ -133,6 +170,8 @@ a {
     margin-top: 20px;
 }
 
+/* Shares card styling between the enhancement summaries
+   and the original and enhanced artifact links. */
 .project-card,
 .artifact-card {
     background-color: var(--surface);
@@ -145,6 +184,7 @@ a {
     transition: box-shadow 0.2s ease;
 }
 
+/* Adds subtle visual feedback when hovering over a card. */
 .project-card:hover,
 .artifact-card:hover {
     box-shadow: 0 4px 14px rgba(32, 34, 56, 0.08);
@@ -155,6 +195,7 @@ a {
     margin: 8px 0 12px;
 }
 
+/* Distinguishes enhancement category labels from headings. */
 .category {
     color: var(--link);
     font-size: 12px;
@@ -163,6 +204,8 @@ a {
     letter-spacing: 0.7px;
 }
 
+/* Uses automatic top margins to position links at the
+   bottom of cards regardless of differences in content length. */
 .project-link,
 .artifact-card a {
     color: var(--link);
@@ -177,7 +220,12 @@ a {
     text-decoration: underline;
 }
 
-/* Technology labels */
+/* ==================================================
+   Technology Labels
+   ================================================== */
+
+/* Allows technology labels to wrap onto additional
+   lines when the available space is limited. */
 .technology-tags {
     display: flex;
     flex-wrap: wrap;
@@ -193,7 +241,12 @@ a {
     font-size: 13px;
 }
 
-/* Images and video */
+/* ==================================================
+   Images and Embedded Media
+   ================================================== */
+
+/* Prevents images and embedded media from exceeding
+   the width of their containing elements. */
 img {
     max-width: 100%;
     height: auto;
@@ -209,7 +262,12 @@ iframe {
     border: 0;
 }
 
-/* Code review video */
+/* ==================================================
+   Code Review Video
+   ================================================== */
+
+/* Maintains a 16:9 aspect ratio for the embedded
+   code review video across different screen sizes. */
 .video-container {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -219,6 +277,7 @@ iframe {
     background-color: #000;
 }
 
+/* Allows the embedded video to fill its container. */
 .video-container iframe {
     display: block;
     width: 100%;
@@ -226,7 +285,12 @@ iframe {
     border: 0;
 }
 
-/* External links */
+/* ==================================================
+   External Links
+   ================================================== */
+
+/* Provides consistent styling for standalone external links,
+   including the alternative YouTube video link. */
 .external-link {
     color: var(--link);
     font-weight: 600;
@@ -238,17 +302,28 @@ iframe {
     text-decoration: underline;
 }
 
-/* Keyboard accessibility */
+/* ==================================================
+   Keyboard Accessibility
+   ================================================== */
+
+/* Provides a visible focus indicator for users
+   navigating the website with a keyboard. */
 a:focus-visible {
     outline: 2px solid var(--link);
     outline-offset: 4px;
 }
 
+/* Uses a lighter focus indicator against the
+   dark navigation background. */
 nav a:focus-visible {
     outline-color: var(--lavender);
 }
 
-/* Footer */
+/* ==================================================
+   Footer
+   ================================================== */
+
+/* Maintains consistent footer styling across all pages. */
 footer {
     text-align: center;
     color: var(--muted);
@@ -258,7 +333,12 @@ footer {
     border-top: 1px solid var(--border);
 }
 
-/* Responsive layout */
+/* ==================================================
+   Responsive Layout
+   ================================================== */
+
+/* Adjusts typography, spacing, navigation, and card
+   layouts for mobile devices and smaller screens. */
 @media (max-width: 600px) {
     header {
         padding: 24px 20px;
@@ -291,25 +371,39 @@ footer {
         font-size: 21px;
     }
 
+    /* Displays cards in a single column on smaller screens. */
     .project-grid,
     .artifact-links {
         grid-template-columns: 1fr;
     }
 }
 
-/* Reduced motion accessibility */
+/* ==================================================
+   Reduced Motion Accessibility
+   ================================================== */
+
+/* Disables visual transitions for users who have
+   enabled reduced motion in their system preferences. */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none;
     }
 }
-/* Professional self-assessment download */
+
+/* ==================================================
+   Document Downloads
+   ================================================== */
+
+/* Separates downloadable Word documents from the
+   professional self-assessment and enhancement narratives. */
 .assessment-download {
     margin-top: 18px;
     padding-top: 16px;
     border-top: 1px solid var(--border);
 }
 
+/* Provides consistent styling for document download links
+   while aligning the download icon with the link text. */
 .download-link {
     display: inline-flex;
     align-items: center;
@@ -324,6 +418,8 @@ footer {
     text-decoration: none;
 }
 
+/* Provides visual feedback when a download link
+   is hovered over or receives keyboard focus. */
 .download-link:hover,
 .download-link:focus-visible {
     background-color: var(--border);
