@@ -303,3 +303,29 @@ footer {
         transition: none;
     }
 }
+/* Professional self-assessment download */
+.assessment-download {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.download-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--lavender-light);
+    color: var(--link);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.download-link:hover,
+.download-link:focus-visible {
+    background-color: var(--border);
+    text-decoration: underline;
+}
